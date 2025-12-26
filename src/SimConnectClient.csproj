@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- SimConnect reference - will be auto-detected at runtime if not found -->
+    <Reference Include="Microsoft.FlightSimulator.SimConnect" Condition="Exists('$(MSFSSDKPath)\SimConnect SDK\lib\managed\Microsoft.FlightSimulator.SimConnect.dll')">
+      <HintPath>$(MSFSSDKPath)\SimConnect SDK\lib\managed\Microsoft.FlightSimulator.SimConnect.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <!-- Fallback to local copy if available -->
+    <Reference Include="Microsoft.FlightSimulator.SimConnect" Condition="Exists('Microsoft.FlightSimulator.SimConnect.dll') And !Exists('$(MSFSSDKPath)\SimConnect SDK\lib\managed\Microsoft.FlightSimulator.SimConnect.dll')">
+      <HintPath>Microsoft.FlightSimulator.SimConnect.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="WebSocketSharp" Version="1.0.3-rc11" />
+    <PackageReference Include="YamlDotNet" Version="16.3.0" />
+  </ItemGroup>
+
+</Project>

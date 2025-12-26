@@ -1,0 +1,33 @@
+# Default Configuration - Basic Flight Controls Only
+# Used for unsupported or unknown aircraft
+
+name: "Unknown Aircraft (Fallback)"
+support_level: "basic"
+description: "Basic flight controls only - manual coordination required for other systems"
+
+# Flight Controls Only
+flight_controls:
+  - name: "Aileron Position"
+    simvar: "AILERON POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Elevator Position"
+    simvar: "ELEVATOR POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Rudder Position"
+    simvar: "RUDDER POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+# Throttle (most aircraft have this)
+engine_controls:
+  - name: "Throttle"
+    simvar: "GENERAL ENG THROTTLE LEVER POSITION:1"
+    unit: "Percent"
+    type: "FLOAT64"
+
+# Note: No autopilot, no systems, no switches
+# Players must manually coordinate any non-flight-control operations

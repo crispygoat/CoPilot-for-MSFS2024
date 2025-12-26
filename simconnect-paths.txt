@@ -1,0 +1,44 @@
+Common SimConnect DLL Locations
+================================
+
+MSFS 2020:
+----------
+C:\MSFS SDK\SimConnect SDK\lib\managed\Microsoft.FlightSimulator.SimConnect.dll
+C:\Program Files (x86)\Microsoft Games\Microsoft Flight Simulator\SimConnect SDK\lib\managed\Microsoft.FlightSimulator.SimConnect.dll
+
+MSFS 2024:
+----------
+(Check your MSFS 2024 installation folder)
+C:\Program Files\Microsoft Flight Simulator 2024\SimConnect\Microsoft.FlightSimulator.SimConnect.dll
+
+Microsoft Store Version:
+------------------------
+C:\Program Files\WindowsApps\Microsoft.FlightSimulator_*\SimConnect\
+
+Steam Version:
+--------------
+C:\Program Files (x86)\Steam\steamapps\common\MicrosoftFlightSimulator\
+
+How to Find Your SimConnect.dll:
+---------------------------------
+1. Search Windows for "Microsoft.FlightSimulator.SimConnect.dll"
+2. Check your MSFS installation directory
+3. Download MSFS SDK if not found (free from flightsimulator.com)
+
+How to Update Project:
+----------------------
+1. Edit src/SimConnectClient.csproj
+2. Find the line with <HintPath>
+3. Replace with your actual path:
+   <HintPath>C:\YOUR_PATH\Microsoft.FlightSimulator.SimConnect.dll</HintPath>
+4. Save and rebuild: dotnet build
+
+Alternative - Environment Variable:
+------------------------------------
+PowerShell:
+  $env:MSFSSDKPath = "C:\MSFS SDK"
+
+Command Prompt:
+  set MSFSSDKPath=C:\MSFS SDK
+
+The project file uses: $(MSFSSDKPath)\SimConnect SDK\lib\managed\...

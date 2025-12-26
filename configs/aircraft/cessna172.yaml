@@ -1,0 +1,174 @@
+# Cessna 172 Skyhawk - Full Support Configuration
+# All systems synchronized for complete shared cockpit experience
+
+name: "Cessna 172 Skyhawk"
+support_level: "full"
+description: "Complete synchronization of all systems, switches, and controls"
+
+# Flight Controls
+flight_controls:
+  - name: "Aileron Position"
+    simvar: "AILERON POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Elevator Position"
+    simvar: "ELEVATOR POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Rudder Position"
+    simvar: "RUDDER POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Elevator Trim"
+    simvar: "ELEVATOR TRIM POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+# Engine Controls
+engine_controls:
+  - name: "Throttle"
+    simvar: "GENERAL ENG THROTTLE LEVER POSITION:1"
+    unit: "Percent"
+    type: "FLOAT64"
+
+  - name: "Mixture"
+    simvar: "GENERAL ENG MIXTURE LEVER POSITION:1"
+    unit: "Percent"
+    type: "FLOAT64"
+
+  - name: "Propeller"
+    simvar: "GENERAL ENG PROPELLER LEVER POSITION:1"
+    unit: "Percent"
+    type: "FLOAT64"
+
+  - name: "Carburetor Heat"
+    simvar: "RECIP CARBURETOR HEAT:1"
+    unit: "Bool"
+    type: "INT32"
+
+# Flight Systems
+flight_systems:
+  - name: "Flaps Handle"
+    simvar: "FLAPS HANDLE POSITION"
+    unit: "Position"
+    type: "FLOAT64"
+
+  - name: "Parking Brake"
+    simvar: "BRAKE PARKING POSITION"
+    unit: "Bool"
+    type: "INT32"
+
+# Electrical Systems
+electrical:
+  - name: "Battery Master"
+    simvar: "ELECTRICAL MASTER BATTERY"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Alternator"
+    simvar: "GENERAL ENG MASTER ALTERNATOR:1"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Avionics Master"
+    simvar: "AVIONICS MASTER SWITCH"
+    unit: "Bool"
+    type: "INT32"
+
+# Lights
+lights:
+  - name: "Beacon Light"
+    simvar: "LIGHT BEACON"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Nav Lights"
+    simvar: "LIGHT NAV"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Strobe Lights"
+    simvar: "LIGHT STROBE"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Landing Light"
+    simvar: "LIGHT LANDING"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Taxi Light"
+    simvar: "LIGHT TAXI"
+    unit: "Bool"
+    type: "INT32"
+
+# Autopilot
+autopilot:
+  - name: "AP Master"
+    simvar: "AUTOPILOT MASTER"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Heading Hold"
+    simvar: "AUTOPILOT HEADING LOCK"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Heading Value"
+    simvar: "AUTOPILOT HEADING LOCK DIR"
+    unit: "Degrees"
+    type: "FLOAT64"
+
+  - name: "Altitude Hold"
+    simvar: "AUTOPILOT ALTITUDE LOCK"
+    unit: "Bool"
+    type: "INT32"
+
+  - name: "Altitude Value"
+    simvar: "AUTOPILOT ALTITUDE LOCK VAR"
+    unit: "Feet"
+    type: "FLOAT64"
+
+# Radios
+radios:
+  - name: "COM1 Active"
+    simvar: "COM ACTIVE FREQUENCY:1"
+    unit: "MHz"
+    type: "FLOAT64"
+
+  - name: "COM1 Standby"
+    simvar: "COM STANDBY FREQUENCY:1"
+    unit: "MHz"
+    type: "FLOAT64"
+
+  - name: "NAV1 Active"
+    simvar: "NAV ACTIVE FREQUENCY:1"
+    unit: "MHz"
+    type: "FLOAT64"
+
+  - name: "NAV1 Standby"
+    simvar: "NAV STANDBY FREQUENCY:1"
+    unit: "MHz"
+    type: "FLOAT64"
+
+# Fuel System
+fuel:
+  - name: "Fuel Selector"
+    simvar: "FUEL TANK SELECTOR:1"
+    unit: "Enum"
+    type: "INT32"
+
+  - name: "Fuel Pump"
+    simvar: "GENERAL ENG FUEL PUMP SWITCH:1"
+    unit: "Bool"
+    type: "INT32"
+
+# Other Systems
+other:
+  - name: "Pitot Heat"
+    simvar: "PITOT HEAT"
+    unit: "Bool"
+    type: "INT32"
